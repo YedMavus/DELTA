@@ -1,0 +1,6 @@
+__pycache__/
+ckpts/
+pretrained/
+*.pt
+*.h5
+*.pth
